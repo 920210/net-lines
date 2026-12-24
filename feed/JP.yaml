@@ -1,5 +1,5 @@
-# URnetwork CLEAN | 更新时间: 2026-12-24 18:26:25
-# regions: ['sg'] | included: 1
+# URnetwork CLEAN | 更新时间: 2026-12-24 10:47:53
+# regions: ['jp'] | included: 1
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -7,13 +7,13 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-W02 SG 103.170.217.76"
+  - name: "UR-G03 JP 153.168.58.142"
     type: http
-    server: 06haetschvdd7206ib7i0aob84lhejk39qlqfn02a9mkotq3qs40mq7u54.by-us-fmt-5-edge-7.bringyour.com
+    server: 06hafa5k9e2gch7k2r0fe9ejacj6tl7ebna6m4o86b2toohmfffcrkm4co.by-us-fmt-5-edge-0.bringyour.com
     port: 7131
     tls: true
     skip-cert-verify: false
-    # region=SG city=Singapore isp=WebHorizon Internet Services clean=3/3
+    # region=JP city=Yokohama isp=NTT Communications Corporation clean=3/3
 
 proxy-groups:
   - name: "UR-CLEAN"
@@ -22,14 +22,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-W02 SG 103.170.217.76"
-  - name: "UR-SG"
+      - "UR-G03 JP 153.168.58.142"
+  - name: "UR-JP"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-W02 SG 103.170.217.76"
+      - "UR-G03 JP 153.168.58.142"
 
 rules:
   - MATCH,UR-CLEAN

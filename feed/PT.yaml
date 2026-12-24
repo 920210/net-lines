@@ -1,4 +1,4 @@
-# URnetwork CLEAN | 更新时间: 2026-12-24 18:26:25
+# URnetwork CLEAN | 更新时间: 2026-12-24 10:47:53
 # regions: ['pt'] | included: 2
 mixed-port: 7890
 allow-lan: false
@@ -7,17 +7,17 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-W04 PT 89.153.28.29"
+  - name: "UR-W04 PT 89.115.73.0"
     type: http
-    server: 06haeu1gbsthgdmo6k1ddbndctqap4itvf5miiguf91fih08par19iqruk.by-us-fmt-5-edge-4.bringyour.com
-    port: 7119
+    server: 06hafacl06m10ibcgeq1bhga1t0ek1clo8pt3vgmgnf0f0pvhma0nvnaj8.by-us-fmt-5-edge-0.bringyour.com
+    port: 7137
     tls: true
     skip-cert-verify: false
-    # region=PT city=Covilha isp=NOS Comunicacoes S.A. clean=3/3
+    # region=PT city=Lisbon isp=Vodafone Portugal clean=3/3
   - name: "UR-faculty-quiz-80 PT 95.136.41.217"
     type: http
-    server: 06haethf5vqiq1020jacm22ol9rdla8ikfb4b7flqamai7umi0katkeb44.by-us-fmt-5-edge-3.bringyour.com
-    port: 7143
+    server: 06haf5qkdsd4fohsq6uhonpkgfkassi7iqq26l2dp8v6sm80bd1l8t869o.by-us-fmt-5-edge-4.bringyour.com
+    port: 7161
     tls: true
     skip-cert-verify: false
     # region=PT city=Lisbon isp=Vodafone Portugal clean=3/3
@@ -29,7 +29,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-W04 PT 89.153.28.29"
+      - "UR-W04 PT 89.115.73.0"
       - "UR-faculty-quiz-80 PT 95.136.41.217"
   - name: "UR-PT"
     type: url-test
@@ -37,7 +37,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-W04 PT 89.153.28.29"
+      - "UR-W04 PT 89.115.73.0"
       - "UR-faculty-quiz-80 PT 95.136.41.217"
 
 rules:
