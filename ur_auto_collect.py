@@ -4,7 +4,7 @@
 URnetwork 干净线路 自动采集脚本（无界面 / 纯标准库 / Windows + Linux 通用）
 
 流程：
-  1. 读取 accounts.seed.json 里的账号（seedphrase）
+  1. 读取 accounts.seed.json 里的账号（api_key 或 seedphrase）
   2. 按 config.json 的 regions 分配账号（轮询或 account_regions 指定）
   3. 每个账号：登录 -> 检查现有 client -> 采样 my-ip-info + ip-api 判定
        CLEAN 且国家匹配 -> 保留
@@ -119,6 +119,15 @@ def http_json(method, path, token=None, body=None, timeout=30, retries=3):
 # ---------------------------------------------------------------------------
 # URnetwork API
 # ---------------------------------------------------------------------------
+def auth_token(acc):
+    """api_key 账号直接用 key 作为 Bearer；老式 seedphrase 账号走 /auth/login。"""
+    key = (acc.get("api_key") or "").strip()
+    if key:
+        return key, acc.get("network_name", "")
+    jwt, net_name = login(acc["seedphrase"])
+    return jwt, net_name
+
+
 def login(seedphrase):
     code, r = http_json("POST", "/auth/login", body={"seedphrase": seedphrase, "result_errors": True})
     if code < 200 or code >= 300 or not isinstance(r, dict):
@@ -434,7 +443,7 @@ def process_account(acc, target_cc, loc, cfg, state_entry, log, recheck=False):
     try:
         if not loc or not loc.get("location_id"):
             raise RuntimeError(f"地区 {cc} 不在当前 provider-locations 中")
-        jwt, net_name = login(acc["seedphrase"])
+        jwt, net_name = auth_token(acc)
         if net_name:
             entry["network_name"] = net_name
 
@@ -860,15 +869,19 @@ def load_accounts(path):
     items = data if isinstance(data, list) else data.get("accounts", [])
     out = []
     for i, a in enumerate(items):
-        if not isinstance(a, dict) or not a.get("seedphrase"):
+        if not isinstance(a, dict) or not (a.get("api_key") or a.get("seedphrase")):
             continue
-        out.append({
+        item = {
             "label": a.get("label") or a.get("id") or a.get("network_name") or f"UR{i+1:02d}",
             "network_name": a.get("network_name", ""),
-            "seedphrase": a.get("seedphrase"),
-        })
+        }
+        if a.get("api_key"):
+            item["api_key"] = a["api_key"]
+        else:
+            item["seedphrase"] = a["seedphrase"]
+        out.append(item)
     if not out:
-        raise RuntimeError(f"账号文件 {path} 里没有有效 seedphrase 账号")
+        raise RuntimeError(f"账号文件 {path} 里没有有效账号（api_key / seedphrase）")
     return out
 
 

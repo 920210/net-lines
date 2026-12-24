@@ -1,6 +1,0 @@
-UR-G01	HK	119.237.208.232	https://06hafco53t05og2tb8miiucd9vk4ln9vn225rpe6drom4mmhvkrpmp85pc.by-us-fmt-5-edge-0.bringyour.com:7137	/home/runner/work/net-lines/net-lines/feed/ORIG_HK_UR-G01_QR.png
-UR-G02	US	99.174.110.1	https://06hafco711m8ot2b2cnmjgtnvlfr2amsj8suj5hnprfbouqsv2o5ltd3ao.by-us-fmt-5-edge-4.bringyour.com:7155	/home/runner/work/net-lines/net-lines/feed/ORIG_US_UR-G02_QR.png
-UR-G05	IL	79.180.120.233	https://06hafcr38j3bok2jb7oerak6f2jhkivn7k2df1jm9b0nouvq281qae9ivg.by-us-fmt-5-edge-3.bringyour.com:7167	/home/runner/work/net-lines/net-lines/feed/ORIG_IL_UR-G05_QR.png
-UR-G06	TR	45.74.241.141	https://06hafcrujf172plu5p2a0um5cvvbctgc50kqf7f8fio3o619svobam3jcs.by-us-fmt-5-edge-1.bringyour.com:7173	/home/runner/work/net-lines/net-lines/feed/ORIG_TR_UR-G06_QR.png
-UR-W04	PT	85.247.159.143	https://06hafd2vom3r660j9oatuvp1iuu0f8s5h8l9dfrdlc550e9nhujulsevc8.by-us-fmt-5-edge-0.bringyour.com:7131	/home/runner/work/net-lines/net-lines/feed/ORIG_PT_UR-W04_QR.png
-faculty-quiz-80	PT	95.136.41.217	https://06hafcsc7p8ul1t79eqo8651r0852lcvlb7pool5jilbbok0eba11nl7rc.by-us-fmt-5-edge-3.bringyour.com:7119	/home/runner/work/net-lines/net-lines/feed/ORIG_PT_faculty-quiz-80_QR.png
