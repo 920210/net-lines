@@ -3,7 +3,17 @@
   "state_file": "state.json",
   "output_dir": "feed",
   "log_file": "logs/ur_auto.log",
-  "regions": ["pt", "hk", "us", "jp", "th", "il", "tr", "br", "sg", "kr"],
+  "regions": [
+    "pt",
+    "hk",
+    "us",
+    "jp",
+    "th",
+    "il",
+    "tr",
+    "br",
+    "sg"
+  ],
   "workers": 4,
   "samples": 3,
   "attempts": 4,
