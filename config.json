@@ -1,0 +1,12 @@
+{
+  "accounts_file": "accounts.seed.json",
+  "state_file": "state.json",
+  "output_dir": "feed",
+  "log_file": "logs/ur_auto.log",
+  "regions": ["pt", "hk", "us", "jp", "th", "il", "tr", "br", "sg", "kr"],
+  "workers": 4,
+  "samples": 3,
+  "attempts": 4,
+  "interval_minutes": 60,
+  "public_base_url": "https://raw.githubusercontent.com/920210/net-lines/main/feed"
+}

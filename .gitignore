@@ -1,0 +1,7 @@
+# 本地账号种子（只放 GitHub Secrets：UR_ACCOUNTS_JSON）
+accounts.seed.json
+*.seed.json
+logs/
+*.tmp
+*.tmp.png
+__pycache__/

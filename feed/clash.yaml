@@ -1,0 +1,119 @@
+# URnetwork CLEAN | 更新时间: 2026-12-24 18:26:25
+# regions: ['pt', 'hk', 'us', 'jp', 'th', 'il', 'tr', 'br', 'sg', 'kr'] | included: 7
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+
+proxies:
+  - name: "UR-W01 BR 151.245.115.129"
+    type: http
+    server: 06haetrtaq08c9rbl2vqj9e6ghf8m6e68jn76qd9fvvmidv0qvhugmcjko.by-us-fmt-5-edge-0.bringyour.com
+    port: 7167
+    tls: true
+    skip-cert-verify: false
+    # region=BR city=Rio de Janeiro isp=Datacamp Limited clean=3/3
+  - name: "UR-G05 IL 79.180.120.233"
+    type: http
+    server: 06haetq4ob2ghcik3askcqu13gglsdavsh910db1n2du2rqkjke77kjf40.by-us-fmt-5-edge-4.bringyour.com
+    port: 7131
+    tls: true
+    skip-cert-verify: false
+    # region=IL city=Tel Aviv isp=Cogent Communications clean=3/3
+  - name: "UR-W04 PT 89.153.28.29"
+    type: http
+    server: 06haeu1gbsthgdmo6k1ddbndctqap4itvf5miiguf91fih08par19iqruk.by-us-fmt-5-edge-4.bringyour.com
+    port: 7119
+    tls: true
+    skip-cert-verify: false
+    # region=PT city=Covilha isp=NOS Comunicacoes S.A. clean=3/3
+  - name: "UR-faculty-quiz-80 PT 95.136.41.217"
+    type: http
+    server: 06haethf5vqiq1020jacm22ol9rdla8ikfb4b7flqamai7umi0katkeb44.by-us-fmt-5-edge-3.bringyour.com
+    port: 7143
+    tls: true
+    skip-cert-verify: false
+    # region=PT city=Lisbon isp=Vodafone Portugal clean=3/3
+  - name: "UR-W02 SG 103.170.217.76"
+    type: http
+    server: 06haetschvdd7206ib7i0aob84lhejk39qlqfn02a9mkotq3qs40mq7u54.by-us-fmt-5-edge-7.bringyour.com
+    port: 7131
+    tls: true
+    skip-cert-verify: false
+    # region=SG city=Singapore isp=WebHorizon Internet Services clean=3/3
+  - name: "UR-G04 TH 49.237.16.230"
+    type: http
+    server: 06haetnpheiq3opqpodvso5f1rfipcv5v3l67s2onsfd10cr0q60u6qugs.by-us-fmt-5-edge-3.bringyour.com
+    port: 7173
+    tls: true
+    skip-cert-verify: false
+    # region=TH city=Bangkok isp=TRUEMOVE clean=3/3
+  - name: "UR-G06 TR 45.74.241.141"
+    type: http
+    server: 06haetrrkqplv1vgvm5icrj3bftjlh76fu1g9nn3mp3j15j00v1ekt2ag0.by-us-fmt-5-edge-7.bringyour.com
+    port: 7131
+    tls: true
+    skip-cert-verify: false
+    # region=TR city=Istanbul isp=Erlion Bilisim Limited Sirketi clean=3/3
+
+proxy-groups:
+  - name: "UR-CLEAN"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-W01 BR 151.245.115.129"
+      - "UR-G05 IL 79.180.120.233"
+      - "UR-W04 PT 89.153.28.29"
+      - "UR-faculty-quiz-80 PT 95.136.41.217"
+      - "UR-W02 SG 103.170.217.76"
+      - "UR-G04 TH 49.237.16.230"
+      - "UR-G06 TR 45.74.241.141"
+  - name: "UR-BR"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-W01 BR 151.245.115.129"
+  - name: "UR-IL"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-G05 IL 79.180.120.233"
+  - name: "UR-PT"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-W04 PT 89.153.28.29"
+      - "UR-faculty-quiz-80 PT 95.136.41.217"
+  - name: "UR-SG"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-W02 SG 103.170.217.76"
+  - name: "UR-TH"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-G04 TH 49.237.16.230"
+  - name: "UR-TR"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-G06 TR 45.74.241.141"
+
+rules:
+  - MATCH,UR-CLEAN
