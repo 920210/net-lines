@@ -1,4 +1,4 @@
-# URnetwork CLEAN | 更新时间: 2026-12-24 14:11:00
+# URnetwork CLEAN | 更新时间: 2026-12-24 16:04:20
 # regions: ['tr'] | included: 1
 mixed-port: 7890
 allow-lan: false
@@ -9,8 +9,8 @@ ipv6: false
 proxies:
   - name: "UR-K07 TR 45.74.241.141"
     type: http
-    server: 06hagon6juo61t6i5t5cou259j1mt51l4jb4ii80rbe637vn46l3uesec4.by-us-fmt-5-edge-0.bringyour.com
-    port: 7173
+    server: 06hahigraeo0rhuro4i46ngomotlged6krtmc7i1qahd725mmhiffighfc.by-us-fmt-5-edge-3.bringyour.com
+    port: 7155
     tls: true
     skip-cert-verify: false
     # region=TR city=Istanbul isp=Erlion Bilisim Limited Sirketi clean=3/3

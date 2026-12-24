@@ -1,4 +1,4 @@
-# URnetwork CLEAN | 更新时间: 2026-12-24 14:11:00
+# URnetwork CLEAN | 更新时间: 2026-12-24 16:04:20
 # regions: ['pt', 'hk', 'us', 'jp', 'th', 'il', 'tr', 'br', 'sg'] | included: 5
 mixed-port: 7890
 allow-lan: false
@@ -7,38 +7,38 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-K08 BR 151.245.115.146"
+  - name: "UR-K02 HK 188.220.4.183"
     type: http
-    server: 06hagoo0brk2o9l54oa8ghtakd7t913svqm3k3n4rpmtvue4o6tj6cqa08.by-us-fmt-5-edge-0.bringyour.com
-    port: 7149
+    server: 06hahikj33o3ard2dfkfvaq1q0emintladnoqfd8gv90ogso2mmevl6qlk.by-us-fmt-5-edge-4.bringyour.com
+    port: 7131
     tls: true
     skip-cert-verify: false
-    # region=BR city=Rio de Janeiro isp=Datacamp Limited clean=3/3
+    # region=HK city=Hong Kong isp=HGC Global Communications Limited clean=3/3
   - name: "UR-K06 IL 79.180.120.233"
     type: http
-    server: 06hagomv05u4e8lm7cmmn721dtd75apnnsa4ur4a7r2kosnrmoq78mq3u0.by-us-fmt-5-edge-7.bringyour.com
-    port: 7143
+    server: 06hahig9lbdfu59u1nnju0hg89m9bgtqjonel6503turksuaq8hrp45u3k.by-us-fmt-5-edge-3.bringyour.com
+    port: 7173
     tls: true
     skip-cert-verify: false
     # region=IL city=Tel Aviv isp=Cogent Communications clean=3/3
-  - name: "UR-K04 JP 122.134.216.49"
+  - name: "UR-K04 JP 109.111.56.166"
     type: http
-    server: 06hagok9hkg3oertvj3rvl0rnmje7ooee3pk6im6lobigh8h13178dvl2o.by-us-fmt-5-edge-7.bringyour.com
-    port: 7161
+    server: 06hahifa09q7f9ue4kd8lciaffe5fcm172d6oi3i4oi7urfsfnnhre6jos.by-us-fmt-5-edge-7.bringyour.com
+    port: 7119
     tls: true
     skip-cert-verify: false
-    # region=JP city=Inzai isp=NEC BIGLOBE Ltd. clean=3/3
-  - name: "UR-K01 PT 95.136.41.217"
+    # region=JP city=Tokyo isp=ByteVirt LLC clean=3/3
+  - name: "UR-K01 PT 2.81.233.50"
     type: http
-    server: 06hagokbvcdj4pl4nidufkrv19gb9jsdmpvvgmeqq2fdq59ujtkpgg0kd8.by-us-fmt-5-edge-7.bringyour.com
-    port: 7167
+    server: 06hahiejelohr107kvhjlpbjhnskd1c3eosb73tr6e4ps6quq2ct43oqcg.by-us-fmt-5-edge-4.bringyour.com
+    port: 7143
     tls: true
     skip-cert-verify: false
-    # region=PT city=Lisbon isp=Vodafone Portugal clean=3/3
+    # region=PT city=Matosinhos Municipality isp=PT Comunicacoes S.A clean=3/3
   - name: "UR-K07 TR 45.74.241.141"
     type: http
-    server: 06hagon6juo61t6i5t5cou259j1mt51l4jb4ii80rbe637vn46l3uesec4.by-us-fmt-5-edge-0.bringyour.com
-    port: 7173
+    server: 06hahigraeo0rhuro4i46ngomotlged6krtmc7i1qahd725mmhiffighfc.by-us-fmt-5-edge-3.bringyour.com
+    port: 7155
     tls: true
     skip-cert-verify: false
     # region=TR city=Istanbul isp=Erlion Bilisim Limited Sirketi clean=3/3
@@ -50,18 +50,18 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K08 BR 151.245.115.146"
+      - "UR-K02 HK 188.220.4.183"
       - "UR-K06 IL 79.180.120.233"
-      - "UR-K04 JP 122.134.216.49"
-      - "UR-K01 PT 95.136.41.217"
+      - "UR-K04 JP 109.111.56.166"
+      - "UR-K01 PT 2.81.233.50"
       - "UR-K07 TR 45.74.241.141"
-  - name: "UR-BR"
+  - name: "UR-HK"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K08 BR 151.245.115.146"
+      - "UR-K02 HK 188.220.4.183"
   - name: "UR-IL"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
@@ -75,14 +75,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K04 JP 122.134.216.49"
+      - "UR-K04 JP 109.111.56.166"
   - name: "UR-PT"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K01 PT 95.136.41.217"
+      - "UR-K01 PT 2.81.233.50"
   - name: "UR-TR"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"

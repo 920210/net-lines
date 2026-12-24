@@ -1,5 +1,5 @@
-# URnetwork CLEAN | 更新时间: 2026-12-24 14:11:00
-# regions: ['br'] | included: 1
+# URnetwork CLEAN | 更新时间: 2026-12-24 16:04:20
+# regions: ['hk'] | included: 1
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -7,13 +7,13 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-K08 BR 151.245.115.146"
+  - name: "UR-K02 HK 188.220.4.183"
     type: http
-    server: 06hagoo0brk2o9l54oa8ghtakd7t913svqm3k3n4rpmtvue4o6tj6cqa08.by-us-fmt-5-edge-0.bringyour.com
-    port: 7149
+    server: 06hahikj33o3ard2dfkfvaq1q0emintladnoqfd8gv90ogso2mmevl6qlk.by-us-fmt-5-edge-4.bringyour.com
+    port: 7131
     tls: true
     skip-cert-verify: false
-    # region=BR city=Rio de Janeiro isp=Datacamp Limited clean=3/3
+    # region=HK city=Hong Kong isp=HGC Global Communications Limited clean=3/3
 
 proxy-groups:
   - name: "UR-CLEAN"
@@ -22,14 +22,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K08 BR 151.245.115.146"
-  - name: "UR-BR"
+      - "UR-K02 HK 188.220.4.183"
+  - name: "UR-HK"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K08 BR 151.245.115.146"
+      - "UR-K02 HK 188.220.4.183"
 
 rules:
   - MATCH,UR-CLEAN
