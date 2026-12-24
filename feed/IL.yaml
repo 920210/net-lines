@@ -1,4 +1,4 @@
-# URnetwork CLEAN | 更新时间: 2026-12-24 10:47:53
+# URnetwork CLEAN | 更新时间: 2026-12-24 10:59:49
 # regions: ['il'] | included: 1
 mixed-port: 7890
 allow-lan: false
@@ -9,8 +9,8 @@ ipv6: false
 proxies:
   - name: "UR-G05 IL 79.180.120.233"
     type: http
-    server: 06hafa3dutp9p783416bjb3b9une19oustdrm9g1oe3dkv97jpdknarc4s.by-us-fmt-5-edge-0.bringyour.com
-    port: 7155
+    server: 06hafcr38j3bok2jb7oerak6f2jhkivn7k2df1jm9b0nouvq281qae9ivg.by-us-fmt-5-edge-3.bringyour.com
+    port: 7167
     tls: true
     skip-cert-verify: false
     # region=IL city=Tel Aviv isp=Cogent Communications clean=3/3

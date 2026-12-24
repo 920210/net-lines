@@ -1,4 +1,4 @@
-# URnetwork CLEAN | 更新时间: 2026-12-24 10:47:53
+# URnetwork CLEAN | 更新时间: 2026-12-24 10:59:49
 # regions: ['us'] | included: 1
 mixed-port: 7890
 allow-lan: false
@@ -7,13 +7,13 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-G02 US 74.219.15.116"
+  - name: "UR-G02 US 99.174.110.1"
     type: http
-    server: 06haf2b785aacqge6btnqa4d6v1bk4o32o0ojla8ub66knfs9lj2jsug5o.by-us-fmt-5-edge-7.bringyour.com
+    server: 06hafco711m8ot2b2cnmjgtnvlfr2amsj8suj5hnprfbouqsv2o5ltd3ao.by-us-fmt-5-edge-4.bringyour.com
     port: 7155
     tls: true
     skip-cert-verify: false
-    # region=US city=Ashburn isp=Charter Communications Inc clean=3/3
+    # region=US city=Jacksonville isp=AT&T Enterprises, LLC clean=3/3
 
 proxy-groups:
   - name: "UR-CLEAN"
@@ -22,14 +22,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-G02 US 74.219.15.116"
+      - "UR-G02 US 99.174.110.1"
   - name: "UR-US"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-G02 US 74.219.15.116"
+      - "UR-G02 US 99.174.110.1"
 
 rules:
   - MATCH,UR-CLEAN
