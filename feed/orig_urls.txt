@@ -1,5 +1,4 @@
-UR-K01	PT	2.81.233.50	https://06hahiejelohr107kvhjlpbjhnskd1c3eosb73tr6e4ps6quq2ct43oqcg.by-us-fmt-5-edge-4.bringyour.com:7143	/home/runner/work/net-lines/net-lines/feed/ORIG_PT_UR-K01_QR.png
-UR-K02	HK	188.220.4.183	https://06hahikj33o3ard2dfkfvaq1q0emintladnoqfd8gv90ogso2mmevl6qlk.by-us-fmt-5-edge-4.bringyour.com:7131	/home/runner/work/net-lines/net-lines/feed/ORIG_HK_UR-K02_QR.png
-UR-K04	JP	109.111.56.166	https://06hahifa09q7f9ue4kd8lciaffe5fcm172d6oi3i4oi7urfsfnnhre6jos.by-us-fmt-5-edge-7.bringyour.com:7119	/home/runner/work/net-lines/net-lines/feed/ORIG_JP_UR-K04_QR.png
-UR-K06	IL	79.180.120.233	https://06hahig9lbdfu59u1nnju0hg89m9bgtqjonel6503turksuaq8hrp45u3k.by-us-fmt-5-edge-3.bringyour.com:7173	/home/runner/work/net-lines/net-lines/feed/ORIG_IL_UR-K06_QR.png
-UR-K07	TR	45.74.241.141	https://06hahigraeo0rhuro4i46ngomotlged6krtmc7i1qahd725mmhiffighfc.by-us-fmt-5-edge-3.bringyour.com:7155	/home/runner/work/net-lines/net-lines/feed/ORIG_TR_UR-K07_QR.png
+UR-K01	PT	2.81.233.50	https://06hajl6clj2ri4ceaj7a230trjtacq33ktus94ip11vgj86aqjrg0dm9fg.by-us-fmt-5-edge-7.bringyour.com:7125	/home/runner/work/net-lines/net-lines/feed/ORIG_PT_UR-K01_QR.png
+UR-K05	TH	180.183.155.99	https://06hajl7dnd7e55q33k9gi4q441f0csasd6sq7n7sd1hue727jarhutj828.by-us-fmt-5-edge-1.bringyour.com:7125	/home/runner/work/net-lines/net-lines/feed/ORIG_TH_UR-K05_QR.png
+UR-K06	IL	79.176.255.144	https://06hajldl7un9st5mub4sqrqqomje9iigf8d0nv6s9ha8kcivph2njuhlbc.by-us-fmt-5-edge-7.bringyour.com:7161	/home/runner/work/net-lines/net-lines/feed/ORIG_IL_UR-K06_QR.png
+UR-K07	TR	45.74.241.141	https://06hajl985mh4cnm4bcq07b1nnk64jv3d1konlt4nkh21nd6so6vbodbqlk.by-us-fmt-5-edge-7.bringyour.com:7161	/home/runner/work/net-lines/net-lines/feed/ORIG_TR_UR-K07_QR.png

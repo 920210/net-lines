@@ -1,4 +1,4 @@
-# URnetwork CLEAN | 更新时间: 2026-12-24 16:04:20
+# URnetwork CLEAN | 更新时间: 2026-12-24 20:55:38
 # regions: ['pt'] | included: 1
 mixed-port: 7890
 allow-lan: false
@@ -9,8 +9,8 @@ ipv6: false
 proxies:
   - name: "UR-K01 PT 2.81.233.50"
     type: http
-    server: 06hahiejelohr107kvhjlpbjhnskd1c3eosb73tr6e4ps6quq2ct43oqcg.by-us-fmt-5-edge-4.bringyour.com
-    port: 7143
+    server: 06hajl6clj2ri4ceaj7a230trjtacq33ktus94ip11vgj86aqjrg0dm9fg.by-us-fmt-5-edge-7.bringyour.com
+    port: 7125
     tls: true
     skip-cert-verify: false
     # region=PT city=Matosinhos Municipality isp=PT Comunicacoes S.A clean=3/3
