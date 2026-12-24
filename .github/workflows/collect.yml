@@ -44,11 +44,7 @@ jobs:
 
       - name: Collect
         run: |
-          if [ "${{ github.event.inputs.recheck }}" = "true" ]; then
-            python ur_auto_collect.py --once --recheck
-          else
-            python ur_auto_collect.py --once
-          fi
+          python ur_auto_collect.py --once --recheck
 
       - name: Commit results
         run: |
