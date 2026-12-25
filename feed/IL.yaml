@@ -1,5 +1,5 @@
-# URnetwork CLEAN | 更新时间: 2026-12-25 15:47:38
-# regions: ['us'] | included: 1
+# URnetwork CLEAN | 更新时间: 2026-12-25 20:57:24
+# regions: ['il'] | included: 1
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -7,13 +7,13 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-K03 US 148.59.54.183"
+  - name: "UR-K06 IL 79.176.255.136"
     type: http
-    server: 06haro68ntln6tnmp5f8gab4q9f7qgujladc9ln3fnquljsr4s6o9itu28.by-us-fmt-5-edge-1.bringyour.com
+    server: 06hatvdmbu4f1g2tbsuc257kev656umacee6h6oq7uutcvaj162aqg1q0k.by-us-fmt-5-edge-4.bringyour.com
     port: 7143
     tls: true
     skip-cert-verify: false
-    # region=US city=Rochester Hills isp=Msen clean=3/3
+    # region=IL city=Tel Aviv isp=Datacamp Limited clean=3/3
 
 proxy-groups:
   - name: "UR-CLEAN"
@@ -22,14 +22,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K03 US 148.59.54.183"
-  - name: "UR-US"
+      - "UR-K06 IL 79.176.255.136"
+  - name: "UR-IL"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K03 US 148.59.54.183"
+      - "UR-K06 IL 79.176.255.136"
 
 rules:
   - MATCH,UR-CLEAN
