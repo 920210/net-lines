@@ -1,5 +1,5 @@
-# URnetwork CLEAN | 更新时间: 2026-12-24 20:55:38
-# regions: ['th'] | included: 1
+# URnetwork CLEAN | 更新时间: 2026-12-25 01:24:16
+# regions: ['jp'] | included: 1
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -7,13 +7,13 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-K05 TH 180.183.155.99"
+  - name: "UR-K04 JP 116.81.43.104"
     type: http
-    server: 06hajl7dnd7e55q33k9gi4q441f0csasd6sq7n7sd1hue727jarhutj828.by-us-fmt-5-edge-1.bringyour.com
-    port: 7125
+    server: 06halilrmmknuq8703imlr22bglp3qa6pvo8smb573rstknrhjrnn9up58.by-us-fmt-5-edge-1.bringyour.com
+    port: 7155
     tls: true
     skip-cert-verify: false
-    # region=TH city=Bangkok isp=Advanced Wireless Network Company Limited clean=3/3
+    # region=JP city=Hiroshima isp=Enecom, Inc. clean=3/3
 
 proxy-groups:
   - name: "UR-CLEAN"
@@ -22,14 +22,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K05 TH 180.183.155.99"
-  - name: "UR-TH"
+      - "UR-K04 JP 116.81.43.104"
+  - name: "UR-JP"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K05 TH 180.183.155.99"
+      - "UR-K04 JP 116.81.43.104"
 
 rules:
   - MATCH,UR-CLEAN

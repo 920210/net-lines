@@ -1,4 +1,4 @@
-# URnetwork CLEAN | 更新时间: 2026-12-24 20:55:38
+# URnetwork CLEAN | 更新时间: 2026-12-25 01:24:16
 # regions: ['pt'] | included: 1
 mixed-port: 7890
 allow-lan: false
@@ -7,13 +7,13 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-K01 PT 2.81.233.50"
+  - name: "UR-K01 PT 185.222.203.136"
     type: http
-    server: 06hajl6clj2ri4ceaj7a230trjtacq33ktus94ip11vgj86aqjrg0dm9fg.by-us-fmt-5-edge-7.bringyour.com
-    port: 7125
+    server: 06halio662ce388jq6078ots1gmj958tqgn5m9dad10dot6fmfn515flms.by-us-fmt-5-edge-4.bringyour.com
+    port: 7149
     tls: true
     skip-cert-verify: false
-    # region=PT city=Matosinhos Municipality isp=PT Comunicacoes S.A clean=3/3
+    # region=PT city=Lisbon isp=Datacamp Limited clean=3/3
 
 proxy-groups:
   - name: "UR-CLEAN"
@@ -22,14 +22,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K01 PT 2.81.233.50"
+      - "UR-K01 PT 185.222.203.136"
   - name: "UR-PT"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K01 PT 2.81.233.50"
+      - "UR-K01 PT 185.222.203.136"
 
 rules:
   - MATCH,UR-CLEAN
