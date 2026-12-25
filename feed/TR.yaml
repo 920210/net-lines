@@ -1,4 +1,4 @@
-# URnetwork CLEAN | 更新时间: 2026-12-25 01:24:16
+# URnetwork CLEAN | 更新时间: 2026-12-25 08:10:11
 # regions: ['tr'] | included: 1
 mixed-port: 7890
 allow-lan: false
@@ -9,7 +9,7 @@ ipv6: false
 proxies:
   - name: "UR-K07 TR 45.74.241.141"
     type: http
-    server: 06haliq29e3nteiebkjo8ooud8hrluoeg8fo01pn0hbcf53bnqra35kncc.by-us-fmt-5-edge-3.bringyour.com
+    server: 06haofn1tj4kehsnttnahh8513nm94rb81va4a97vrj5o5mh15bom6mk7c.by-us-fmt-5-edge-3.bringyour.com
     port: 7143
     tls: true
     skip-cert-verify: false

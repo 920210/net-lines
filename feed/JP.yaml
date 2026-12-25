@@ -1,4 +1,4 @@
-# URnetwork CLEAN | 更新时间: 2026-12-25 01:24:16
+# URnetwork CLEAN | 更新时间: 2026-12-25 08:10:11
 # regions: ['jp'] | included: 1
 mixed-port: 7890
 allow-lan: false
@@ -7,13 +7,13 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-K04 JP 116.81.43.104"
+  - name: "UR-K04 JP 60.150.170.138"
     type: http
-    server: 06halilrmmknuq8703imlr22bglp3qa6pvo8smb573rstknrhjrnn9up58.by-us-fmt-5-edge-1.bringyour.com
-    port: 7155
+    server: 06haofkj98jlveimnvcge22js54rpsc95bq0mnsk0nd3df5rg8k4dutuj4.by-us-fmt-5-edge-0.bringyour.com
+    port: 7119
     tls: true
     skip-cert-verify: false
-    # region=JP city=Hiroshima isp=Enecom, Inc. clean=3/3
+    # region=JP city=Minato-ku isp=SoftBank Corp. clean=3/3
 
 proxy-groups:
   - name: "UR-CLEAN"
@@ -22,14 +22,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K04 JP 116.81.43.104"
+      - "UR-K04 JP 60.150.170.138"
   - name: "UR-JP"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K04 JP 116.81.43.104"
+      - "UR-K04 JP 60.150.170.138"
 
 rules:
   - MATCH,UR-CLEAN

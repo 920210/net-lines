@@ -1,0 +1,35 @@
+# URnetwork CLEAN | 更新时间: 2026-12-25 08:10:11
+# regions: ['br'] | included: 1
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+
+proxies:
+  - name: "UR-K08 BR 189.37.72.167"
+    type: http
+    server: 06haofoaueapbf4uc9vuahv1n9ru3j4oqleqvkd1o3hrcsnridfp5beorg.by-us-fmt-5-edge-4.bringyour.com
+    port: 7137
+    tls: true
+    skip-cert-verify: false
+    # region=BR city=Uberlândia isp=ALGAR TELECOM S/A clean=3/3
+
+proxy-groups:
+  - name: "UR-CLEAN"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K08 BR 189.37.72.167"
+  - name: "UR-BR"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K08 BR 189.37.72.167"
+
+rules:
+  - MATCH,UR-CLEAN
