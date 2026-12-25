@@ -1,4 +1,4 @@
-# URnetwork CLEAN | 更新时间: 2026-12-25 08:10:11
+# URnetwork CLEAN | 更新时间: 2026-12-25 15:47:38
 # regions: ['pt'] | included: 1
 mixed-port: 7890
 allow-lan: false
@@ -7,13 +7,13 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-K01 PT 109.48.238.16"
+  - name: "UR-K01 PT 85.247.159.143"
     type: http
-    server: 06haoflruhbrdhdee0epjouo8bhsu1hictad5brplm3pu2cstbudj192dc.by-us-fmt-5-edge-0.bringyour.com
-    port: 7119
+    server: 06haro7d3uumff3qrcf18jho5v7eb0296pcr2nbg1mcrncs30tvtj0nav0.by-us-fmt-5-edge-1.bringyour.com
+    port: 7131
     tls: true
     skip-cert-verify: false
-    # region=PT city=Amadora isp=NOS COMUNICACOES S.A clean=3/3
+    # region=PT city=Queluz isp=PT Comunicacoes S.A. clean=3/3
 
 proxy-groups:
   - name: "UR-CLEAN"
@@ -22,14 +22,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K01 PT 109.48.238.16"
+      - "UR-K01 PT 85.247.159.143"
   - name: "UR-PT"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K01 PT 109.48.238.16"
+      - "UR-K01 PT 85.247.159.143"
 
 rules:
   - MATCH,UR-CLEAN
