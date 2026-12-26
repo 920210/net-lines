@@ -1,0 +1,35 @@
+# URnetwork CLEAN | 更新时间: 2026-12-26 19:09:25
+# regions: ['us'] | included: 1
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+
+proxies:
+  - name: "UR-K03 US 198.34.96.67"
+    type: http
+    server: 06hb7g25gr2tf31hrksvd96hagoheff744n58lhbatgar19gfn55fbt03k.by-us-fmt-5-edge-0.bringyour.com
+    port: 7155
+    tls: true
+    skip-cert-verify: false
+    # region=US city=Dallas isp=Bocchi Network LLC clean=3/3
+
+proxy-groups:
+  - name: "UR-CLEAN"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K03 US 198.34.96.67"
+  - name: "UR-US"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K03 US 198.34.96.67"
+
+rules:
+  - MATCH,UR-CLEAN

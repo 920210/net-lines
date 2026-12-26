@@ -1,5 +1,5 @@
-# URnetwork CLEAN | 更新时间: 2026-12-26 14:30:34
-# regions: ['pt', 'hk', 'us', 'jp', 'th', 'il', 'tr', 'br', 'sg'] | included: 1
+# URnetwork CLEAN | 更新时间: 2026-12-26 19:09:25
+# regions: ['pt', 'hk', 'us', 'jp', 'th', 'il', 'tr', 'br', 'sg'] | included: 5
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -7,13 +7,41 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-K01 PT 85.247.159.143"
+  - name: "UR-K02 HK 188.220.4.192"
     type: http
-    server: 06hb5g5igg0d11uv11vt2lautgkv2b1aof017pjuv2vj2g0lua3k2hgq2s.by-us-fmt-5-edge-1.bringyour.com
-    port: 7167
+    server: 06hb7g32ujh3jllir36o9oj85cccsd8o4219prb60nsgbjbefd7gkg0dkk.by-us-fmt-5-edge-1.bringyour.com
+    port: 7143
     tls: true
     skip-cert-verify: false
-    # region=PT city=Queluz isp=PT Comunicacoes S.A. clean=3/3
+    # region=HK city=Hong Kong isp=HGC Global Communications Limited clean=3/3
+  - name: "UR-K06 IL 79.176.255.144"
+    type: http
+    server: 06hb7g6qi462qblnine94o5eb9oouimcv2l27mfclvl5qaaf6p1f6tu1es.by-us-fmt-5-edge-1.bringyour.com
+    port: 7161
+    tls: true
+    skip-cert-verify: false
+    # region=IL city=Tel Aviv isp=Datacamp Limited clean=3/3
+  - name: "UR-K01 PT 109.50.190.212"
+    type: http
+    server: 06hb7g269s4gbcr97oh1mamc56mrbpuibbl3fo8gcpv7rrv1kb0u8ne3cg.by-us-fmt-5-edge-0.bringyour.com
+    port: 7149
+    tls: true
+    skip-cert-verify: false
+    # region=PT city=Guimarães isp=NOS COMUNICACOES S.A clean=3/3
+  - name: "UR-K07 TR 45.74.241.141"
+    type: http
+    server: 06hb7g5d67da17c2rq0bs6rg6v29v15q98hloorsk4hk6jqbifve2qpm40.by-us-fmt-5-edge-4.bringyour.com
+    port: 7131
+    tls: true
+    skip-cert-verify: false
+    # region=TR city=Istanbul isp=Erlion Bilisim Limited Sirketi clean=3/3
+  - name: "UR-K03 US 198.34.96.67"
+    type: http
+    server: 06hb7g25gr2tf31hrksvd96hagoheff744n58lhbatgar19gfn55fbt03k.by-us-fmt-5-edge-0.bringyour.com
+    port: 7155
+    tls: true
+    skip-cert-verify: false
+    # region=US city=Dallas isp=Bocchi Network LLC clean=3/3
 
 proxy-groups:
   - name: "UR-CLEAN"
@@ -22,14 +50,46 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K01 PT 85.247.159.143"
+      - "UR-K02 HK 188.220.4.192"
+      - "UR-K06 IL 79.176.255.144"
+      - "UR-K01 PT 109.50.190.212"
+      - "UR-K07 TR 45.74.241.141"
+      - "UR-K03 US 198.34.96.67"
+  - name: "UR-HK"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K02 HK 188.220.4.192"
+  - name: "UR-IL"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K06 IL 79.176.255.144"
   - name: "UR-PT"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K01 PT 85.247.159.143"
+      - "UR-K01 PT 109.50.190.212"
+  - name: "UR-TR"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K07 TR 45.74.241.141"
+  - name: "UR-US"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K03 US 198.34.96.67"
 
 rules:
   - MATCH,UR-CLEAN

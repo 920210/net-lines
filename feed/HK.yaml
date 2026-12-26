@@ -1,0 +1,35 @@
+# URnetwork CLEAN | 更新时间: 2026-12-26 19:09:25
+# regions: ['hk'] | included: 1
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+
+proxies:
+  - name: "UR-K02 HK 188.220.4.192"
+    type: http
+    server: 06hb7g32ujh3jllir36o9oj85cccsd8o4219prb60nsgbjbefd7gkg0dkk.by-us-fmt-5-edge-1.bringyour.com
+    port: 7143
+    tls: true
+    skip-cert-verify: false
+    # region=HK city=Hong Kong isp=HGC Global Communications Limited clean=3/3
+
+proxy-groups:
+  - name: "UR-CLEAN"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K02 HK 188.220.4.192"
+  - name: "UR-HK"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K02 HK 188.220.4.192"
+
+rules:
+  - MATCH,UR-CLEAN
