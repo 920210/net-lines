@@ -1,0 +1,35 @@
+# URnetwork CLEAN | 更新时间: 2026-12-26 07:22:18
+# regions: ['il'] | included: 1
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+
+proxies:
+  - name: "UR-K06 IL 79.176.255.144"
+    type: http
+    server: 06hb2e9vgqr8e5jfgvfoo5diea94aa1jqriipqqr8ts0vcl09c6vqhl154.by-us-fmt-5-edge-0.bringyour.com
+    port: 7131
+    tls: true
+    skip-cert-verify: false
+    # region=IL city=Tel Aviv isp=Datacamp Limited clean=3/3
+
+proxy-groups:
+  - name: "UR-CLEAN"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K06 IL 79.176.255.144"
+  - name: "UR-IL"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K06 IL 79.176.255.144"
+
+rules:
+  - MATCH,UR-CLEAN

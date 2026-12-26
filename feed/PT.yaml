@@ -1,4 +1,4 @@
-# URnetwork CLEAN | 更新时间: 2026-12-26 01:14:54
+# URnetwork CLEAN | 更新时间: 2026-12-26 07:22:18
 # regions: ['pt'] | included: 1
 mixed-port: 7890
 allow-lan: false
@@ -7,13 +7,13 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-K01 PT 89.181.153.205"
+  - name: "UR-K01 PT 95.136.41.217"
     type: http
-    server: 06havq56r0bfvd7g6bm4lprblhaigta3q6egtvkggnp2ldhjke6lpt4lik.by-us-fmt-5-edge-4.bringyour.com
-    port: 7155
+    server: 06hb2e70uq2dvndgg7coa3t0d49b0p6flr34vfck9bjej6shm58sqedk0g.by-us-fmt-5-edge-7.bringyour.com
+    port: 7167
     tls: true
     skip-cert-verify: false
-    # region=PT city=Porto isp=NOS COMUNICACOES S.A clean=3/3
+    # region=PT city=Lisbon isp=Vodafone Portugal clean=3/3
 
 proxy-groups:
   - name: "UR-CLEAN"
@@ -22,14 +22,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K01 PT 89.181.153.205"
+      - "UR-K01 PT 95.136.41.217"
   - name: "UR-PT"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K01 PT 89.181.153.205"
+      - "UR-K01 PT 95.136.41.217"
 
 rules:
   - MATCH,UR-CLEAN

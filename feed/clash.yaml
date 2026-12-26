@@ -1,5 +1,5 @@
-# URnetwork CLEAN | 更新时间: 2026-12-26 01:14:54
-# regions: ['pt', 'hk', 'us', 'jp', 'th', 'il', 'tr', 'br', 'sg'] | included: 3
+# URnetwork CLEAN | 更新时间: 2026-12-26 07:22:18
+# regions: ['pt', 'hk', 'us', 'jp', 'th', 'il', 'tr', 'br', 'sg'] | included: 4
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -7,24 +7,31 @@ log-level: warning
 ipv6: false
 
 proxies:
-  - name: "UR-K01 PT 89.181.153.205"
+  - name: "UR-K02 HK 183.179.223.70"
     type: http
-    server: 06havq56r0bfvd7g6bm4lprblhaigta3q6egtvkggnp2ldhjke6lpt4lik.by-us-fmt-5-edge-4.bringyour.com
-    port: 7155
+    server: 06hb2e6uijn7mkt75g8krpn9bs8c6dfg5c8rn56ksmpmsvkr3342qqcv6c.by-us-fmt-5-edge-4.bringyour.com
+    port: 7131
     tls: true
     skip-cert-verify: false
-    # region=PT city=Porto isp=NOS COMUNICACOES S.A clean=3/3
-  - name: "UR-K05 TH 180.183.164.83"
+    # region=HK city=Kwun Tong isp=Hong Kong Broadband Network Limited clean=3/3
+  - name: "UR-K06 IL 79.176.255.144"
     type: http
-    server: 06havqb0breu18b2oc7kvg8vb2pgldu0qr2d6jnp310ukhemhneakp5mp4.by-us-fmt-5-edge-7.bringyour.com
-    port: 7125
+    server: 06hb2e9vgqr8e5jfgvfoo5diea94aa1jqriipqqr8ts0vcl09c6vqhl154.by-us-fmt-5-edge-0.bringyour.com
+    port: 7131
     tls: true
     skip-cert-verify: false
-    # region=TH city=Bangkok isp=Advanced Wireless Network Company Limited clean=3/3
+    # region=IL city=Tel Aviv isp=Datacamp Limited clean=3/3
+  - name: "UR-K01 PT 95.136.41.217"
+    type: http
+    server: 06hb2e70uq2dvndgg7coa3t0d49b0p6flr34vfck9bjej6shm58sqedk0g.by-us-fmt-5-edge-7.bringyour.com
+    port: 7167
+    tls: true
+    skip-cert-verify: false
+    # region=PT city=Lisbon isp=Vodafone Portugal clean=3/3
   - name: "UR-K07 TR 45.74.241.141"
     type: http
-    server: 06havq8hhl70panfn9t7g9m5jru59f3mfkqmmobb4igapkhu5gj2d4scfk.by-us-fmt-5-edge-1.bringyour.com
-    port: 7131
+    server: 06hb2eak0es3vmahas3i53qh9964r4t14lh69507v28gk4raq5l7oi4iu8.by-us-fmt-5-edge-7.bringyour.com
+    port: 7125
     tls: true
     skip-cert-verify: false
     # region=TR city=Istanbul isp=Erlion Bilisim Limited Sirketi clean=3/3
@@ -36,23 +43,31 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K01 PT 89.181.153.205"
-      - "UR-K05 TH 180.183.164.83"
+      - "UR-K02 HK 183.179.223.70"
+      - "UR-K06 IL 79.176.255.144"
+      - "UR-K01 PT 95.136.41.217"
       - "UR-K07 TR 45.74.241.141"
+  - name: "UR-HK"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K02 HK 183.179.223.70"
+  - name: "UR-IL"
+    type: url-test
+    url: "https://api.bringyour.com/my-ip-info"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "UR-K06 IL 79.176.255.144"
   - name: "UR-PT"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
     interval: 300
     tolerance: 50
     proxies:
-      - "UR-K01 PT 89.181.153.205"
-  - name: "UR-TH"
-    type: url-test
-    url: "https://api.bringyour.com/my-ip-info"
-    interval: 300
-    tolerance: 50
-    proxies:
-      - "UR-K05 TH 180.183.164.83"
+      - "UR-K01 PT 95.136.41.217"
   - name: "UR-TR"
     type: url-test
     url: "https://api.bringyour.com/my-ip-info"
