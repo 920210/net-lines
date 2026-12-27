@@ -1,2 +1,0 @@
-UR-K01	PT	95.136.41.217	https://06hb92poppi4m7b4tl3idf9s0h5ljjoh1kk4s4efnd82juf4skc28pqjc0.by-us-fmt-5-edge-1.bringyour.com:7161	/home/runner/work/net-lines/net-lines/feed/ORIG_PT_UR-K01_QR.png
-UR-K07	TR	45.74.241.141	https://06hb93022sk0kgrcsjomi63vlqmhbrt3flf27rdle1sr26cm74mv7rjvks.by-us-fmt-5-edge-4.bringyour.com:7167	/home/runner/work/net-lines/net-lines/feed/ORIG_TR_UR-K07_QR.png
