@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T23:43:16Z",
-  "cycle": 22,
+  "updated_at": "2026-12-30T03:47:17Z",
+  "cycle": 23,
   "accounts": {
     "UR-K01": {
       "label": "UR-K01",
@@ -22,7 +22,7 @@
       "proxy_url": "",
       "provider_id": "",
       "provider_city": "",
-      "updated_at": "2026-12-29T23:42:24Z",
+      "updated_at": "2026-12-30T03:46:25Z",
       "error": "重抽 4 次均未得到 PT CLEAN"
     },
     "UR-K03": {
@@ -43,7 +43,7 @@
       "reason": "hosting",
       "client_id": "",
       "proxy_url": "",
-      "updated_at": "2026-12-29T23:42:24Z",
+      "updated_at": "2026-12-30T03:46:25Z",
       "error": "重抽 4 次均未得到 US CLEAN",
       "provider_id": "01a1ea9b-a78d-a54b-a05c-cbf1629bef7e",
       "provider_city": ""
@@ -68,7 +68,7 @@
       "proxy_url": "",
       "provider_id": "",
       "provider_city": "",
-      "updated_at": "2026-12-29T23:42:24Z",
+      "updated_at": "2026-12-30T03:46:25Z",
       "error": "重抽 4 次均未得到 JP CLEAN"
     },
     "UR-K06": {
@@ -91,7 +91,7 @@
       "proxy_url": "",
       "provider_id": "",
       "provider_city": "",
-      "updated_at": "2026-12-29T23:42:50Z",
+      "updated_at": "2026-12-30T03:46:51Z",
       "error": "重抽 4 次均未得到 IL CLEAN"
     },
     "UR-K07": {
@@ -114,7 +114,7 @@
       "proxy_url": "",
       "provider_id": "01a22801-ddf5-8ddb-8b5d-36de32a4048a",
       "provider_city": "",
-      "updated_at": "2026-12-29T23:42:50Z",
+      "updated_at": "2026-12-30T03:46:51Z",
       "error": "重抽 4 次均未得到 TR CLEAN"
     },
     "UR-K02": {
@@ -135,7 +135,7 @@
       "reason": "hosting",
       "client_id": "",
       "proxy_url": "",
-      "updated_at": "2026-12-29T23:42:24Z",
+      "updated_at": "2026-12-30T03:46:25Z",
       "error": "重抽 4 次均未得到 HK CLEAN",
       "provider_id": "",
       "provider_city": ""
@@ -160,7 +160,7 @@
       "proxy_url": "",
       "provider_id": "01a24c4e-5c16-a7b2-63fb-1490c11bcec7",
       "provider_city": "Uberlândia",
-      "updated_at": "2026-12-29T23:42:50Z",
+      "updated_at": "2026-12-30T03:46:51Z",
       "error": "重抽 4 次均未得到 BR CLEAN"
     },
     "UR-K09": {
@@ -181,7 +181,7 @@
       "reason": "hosting",
       "client_id": "",
       "proxy_url": "",
-      "updated_at": "2026-12-29T23:43:16Z",
+      "updated_at": "2026-12-30T03:47:17Z",
       "error": "重抽 4 次均未得到 SG CLEAN"
     },
     "UR-K05": {
@@ -202,7 +202,7 @@
       "reason": "hosting",
       "client_id": "",
       "proxy_url": "",
-      "updated_at": "2026-12-29T23:42:50Z",
+      "updated_at": "2026-12-30T03:46:51Z",
       "error": "重抽 4 次均未得到 TH CLEAN",
       "provider_id": "",
       "provider_city": ""
